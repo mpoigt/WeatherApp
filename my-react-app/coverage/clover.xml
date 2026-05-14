@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1778786729218" clover="3.2.0">
+  <project timestamp="1778786729218" name="All files">
+    <metrics statements="32" coveredstatements="31" conditionals="21" coveredconditionals="18" methods="9" coveredmethods="9" elements="62" coveredelements="58" complexity="0" loc="32" ncloc="32" packages="2" files="6" classes="6"/>
+    <package name="components.ui">
+      <metrics statements="17" coveredstatements="17" conditionals="8" coveredconditionals="7" methods="7" coveredmethods="7"/>
+      <file name="CitySearch.jsx" path="E:\Universe\Иитп\WeatherApp-master\my-react-app\src\components\ui\CitySearch.jsx">
+        <metrics statements="7" coveredstatements="7" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="1" count="1" type="stmt"/>
+        <line num="2" count="2" type="stmt"/>
+        <line num="3" count="2" type="stmt"/>
+        <line num="4" count="2" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="6" count="2" type="stmt"/>
+        <line num="9" count="2" type="stmt"/>
+      </file>
+      <file name="ForecastList.jsx" path="E:\Universe\Иитп\WeatherApp-master\my-react-app\src\components\ui\ForecastList.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="0" coveredconditionals="0" methods="2" coveredmethods="2"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+        <line num="10" count="4" type="stmt"/>
+      </file>
+      <file name="Temperature.jsx" path="E:\Universe\Иитп\WeatherApp-master\my-react-app\src\components\ui\Temperature.jsx">
+        <metrics statements="3" coveredstatements="3" conditionals="5" coveredconditionals="4" methods="1" coveredmethods="1"/>
+        <line num="1" count="2" type="stmt"/>
+        <line num="5" count="6" type="cond" truecount="1" falsecount="1"/>
+        <line num="6" count="6" type="stmt"/>
+      </file>
+      <file name="WeatherCard.jsx" path="E:\Universe\Иитп\WeatherApp-master\my-react-app\src\components\ui\WeatherCard.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="2" type="stmt"/>
+      </file>
+      <file name="WeatherIcon.jsx" path="E:\Universe\Иитп\WeatherApp-master\my-react-app\src\components\ui\WeatherIcon.jsx">
+        <metrics statements="2" coveredstatements="2" conditionals="3" coveredconditionals="3" methods="1" coveredmethods="1"/>
+        <line num="1" count="2" type="stmt"/>
+        <line num="6" count="6" type="stmt"/>
+      </file>
+    </package>
+    <package name="utils">
+      <metrics statements="15" coveredstatements="14" conditionals="13" coveredconditionals="11" methods="2" coveredmethods="2"/>
+      <file name="weatherUtils.js" path="E:\Universe\Иитп\WeatherApp-master\my-react-app\src\utils\weatherUtils.js">
+        <metrics statements="15" coveredstatements="14" conditionals="13" coveredconditionals="11" methods="2" coveredmethods="2"/>
+        <line num="1" count="1" type="cond" truecount="0" falsecount="1"/>
+        <line num="2" count="5" type="cond" truecount="2" falsecount="0"/>
+        <line num="3" count="1" type="stmt"/>
+        <line num="6" count="4" type="stmt"/>
+        <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+        <line num="9" count="2" type="stmt"/>
+        <line num="12" count="2" type="cond" truecount="1" falsecount="1"/>
+        <line num="13" count="2" type="stmt"/>
+        <line num="16" count="0" type="stmt"/>
+        <line num="19" count="1" type="stmt"/>
+        <line num="20" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="21" count="1" type="stmt"/>
+        <line num="24" count="2" type="cond" truecount="4" falsecount="0"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="28" count="1" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>
